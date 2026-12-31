@@ -28,6 +28,7 @@ namespace prkiller_ng
 			catch { }
 
 			ProcessInspectors.Add(new SvchostProcessInspector());
+			ProcessInspectors.Add(new DllhostProcessInspector());
 		}
 
 		/// <summary>

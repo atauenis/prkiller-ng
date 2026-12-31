@@ -53,6 +53,7 @@ In the Settings window you can configure the program for yourself.
 * Unlimited history in Run dialog box. `Ctrl`+`[OK]` in Run dialog is starting an application without save to history.
 * Toolbar buttons have context menus. **_New in version 2.1._**
 * Can display information about Windows service processes (`svchost.exe`). **_New in version 2.1._**
+* Can display information about COM object host processes (`dllhost.exe`). **_New in version 2.2._**
 * Can display more properties of processes and their executable files. **_New in version 2.1._**
 * Multilanguage support, new configuration file syntax, a bit different dialog boxes.
 * Total threads count does not displaying in title bar.
