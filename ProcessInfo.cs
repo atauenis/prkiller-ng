@@ -235,7 +235,11 @@ namespace prkiller_ng
 						try
 						{ wnd.txtProcInspect.Text += inspector.Inspect(this); }
 						catch (Exception e)
-						{ wnd.txtProcInspect.Text += InspectorName + e.Message; }
+						{
+							wnd.txtProcInspect.Text += InspectorName + e.Message;
+							wnd.txtProcInspect.BackColor = SystemColors.Info;
+							wnd.txtProcInspect.ForeColor = SystemColors.InfoText;
+						}
 					}
 				}
 
