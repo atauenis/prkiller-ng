@@ -21,6 +21,9 @@ namespace prkiller_ng
 		/// </summary>
 		public override string Inspect(ProcessInfo PI)
 		{
+			if (!PI.CommandLine.ToLowerInvariant().StartsWith(Environment.SystemDirectory.ToLowerInvariant()))
+				throw new Exception ("Not a true Service Host process!");
+
 			string ServiceName;
 			Match CmdLineRegex1 = Regex.Match(PI.CommandLine, @"-k (\w*)"); //Windows NT-style
 			Match CmdLineRegex2 = Regex.Match(PI.CommandLine, @"-s (\w*)"); //Windows 10-style
